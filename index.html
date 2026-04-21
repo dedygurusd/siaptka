@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIAP-TKA | Portal Informasi Tes Kemampuan Akademik</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .hero-gradient { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); }
+        .section-padding { padding-top: 5rem; padding-bottom: 5rem; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm border-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-blue-700 tracking-tight">SIAP-TKA</span>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-600 focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-6 text-sm font-semibold">
+                    <a href="#pengertian" class="hover:text-blue-600 transition">Pengertian</a>
+                    <a href="#agenda" class="hover:text-blue-600 transition">Agenda & Jadwal</a>
+                    <a href="#tata-tertib" class="hover:text-blue-600 transition">Tata Tertib</a>
+                    <a href="#peserta" class="hover:text-blue-600 transition">Daftar Peserta</a>
+                    <a href="#bahan-belajar" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">Bahan Belajar</a>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t px-4 pt-2 pb-4 space-y-1 shadow-lg text-center">
+            <a href="#pengertian" class="block px-3 py-2 rounded-md hover:bg-gray-100 font-medium">Pengertian</a>
+            <a href="#agenda" class="block px-3 py-2 rounded-md hover:bg-gray-100 font-medium">Agenda & Jadwal</a>
+            <a href="#tata-tertib" class="block px-3 py-2 rounded-md hover:bg-gray-100 font-medium">Tata Tertib</a>
+            <a href="#peserta" class="block px-3 py-2 rounded-md hover:bg-gray-100 font-medium">Daftar Peserta</a>
+            <a href="#bahan-belajar" class="block px-3 py-2 rounded-md bg-blue-50 text-blue-700 font-bold">Bahan Belajar</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-gradient pt-32 pb-24 text-white text-center px-4">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 tracking-tight">SIAP-TKA</h1>
+            <p class="text-lg md:text-xl opacity-90 mb-10 max-w-2xl mx-auto">Sistem Informasi & Persiapan Tes Kemampuan Akademik SDN 1 Sukadanaham Tahun 2026.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#agenda" class="bg-white text-blue-700 px-8 py-3 rounded-xl font-bold shadow-xl hover:scale-105 transition-all">Lihat Jadwal</a>
+                <a href="#peserta" class="bg-blue-800/40 backdrop-blur border border-white/20 px-8 py-3 rounded-xl font-bold hover:bg-blue-800/60 transition-all">Data Murid Kelas 6</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Pengertian TKA Section -->
+    <section id="pengertian" class="section-padding bg-white">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold text-blue-900 mb-8 border-l-8 border-blue-600 pl-6">Apa itu TKA?</h2>
+                    <div class="space-y-5 text-gray-600 leading-relaxed text-justify">
+                        <p>
+                            <strong>TKA (Tes Kemampuan Akademik)</strong> adalah instrumen penilaian terstandar yang dilatarbelakangi oleh kebutuhan adanya pelaporan capaian akademik individu murid secara objektif.
+                        </p>
+                        <p>
+                            Ketidaksediaan laporan capaian akademik individu dari penilaian terstandar pada beberapa tahun terakhir menimbulkan tantangan signifikan dalam membandingkan capaian akademik antar satuan pendidikan, khususnya saat proses seleksi.
+                        </p>
+                        <p>
+                            Pada situasi seleksi yang hanya didasarkan pada data rapor internal sekolah, seringkali muncul isu mengenai <strong>objektivitas dan keadilan</strong>. TKA hadir sebagai solusi untuk menyediakan data pembanding yang valid dan setara bagi seluruh murid di Indonesia.
+                        </p>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-3xl blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+                    <div class="relative bg-white p-8 rounded-3xl border border-gray-100 shadow-sm">
+                        <h3 class="font-bold text-blue-900 text-xl mb-6 flex items-center">
+                            <i class="fas fa-shield-alt mr-3 text-blue-600"></i> Fokus Utama TKA
+                        </h3>
+                        <div class="space-y-4">
+                            <div class="flex gap-4">
+                                <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0 text-blue-600"><i class="fas fa-check"></i></div>
+                                <div><h4 class="font-bold text-sm">Standardisasi</h4><p class="text-xs text-gray-500">Penyetaraan standar penilaian nasional.</p></div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div class="w-10 h-10 bg-indigo-100 rounded-full flex items-center justify-center flex-shrink-0 text-indigo-600"><i class="fas fa-balance-scale"></i></div>
+                                <div><h4 class="font-bold text-sm">Keadilan</h4><p class="text-xs text-gray-500">Menjamin objektivitas proses seleksi.</p></div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0 text-green-600"><i class="fas fa-chart-line"></i></div>
+                                <div><h4 class="font-bold text-sm">Capaian Akademik</h4><p class="text-xs text-gray-500">Pelaporan individu yang terstandar.</p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agenda Kegiatan -->
+    <section id="agenda" class="section-padding bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-blue-900 mb-4">Agenda & Jadwal TKA 2026</h2>
+            <p class="text-gray-500 mb-12">Berdasarkan Pengumuman BSKAP Kemendikdasmen & SDN 1 Sukadanaham</p>
+            
+            <!-- Roadmap Timeline -->
+            <div class="grid md:grid-cols-5 gap-4 mb-16">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                    <div class="text-blue-600 font-bold text-xs uppercase mb-2">Pendaftaran</div>
+                    <div class="text-sm font-semibold text-gray-800">19 Jan – 28 Feb 2026</div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                    <div class="text-orange-600 font-bold text-xs uppercase mb-2">Simulasi</div>
+                    <div class="text-sm font-semibold text-gray-800">2 – 8 Maret 2026</div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                    <div class="text-purple-600 font-bold text-xs uppercase mb-2">Gladi Bersih</div>
+                    <div class="text-sm font-semibold text-gray-800">9 - 17 Maret 2026</div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 border-2 border-blue-500 ring-4 ring-blue-50">
+                    <div class="text-blue-700 font-bold text-xs uppercase mb-2">Pelaksanaan</div>
+                    <div class="text-sm font-bold text-gray-900">20 - 21 April 2026</div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                    <div class="text-green-600 font-bold text-xs uppercase mb-2">Pengumuman</div>
+                    <div class="text-sm font-semibold text-gray-800">24 Mei 2026</div>
+                </div>
+            </div>
+
+            <!-- Detailed Schedule & Sessions -->
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Durasi Ujian -->
+                <div class="bg-white rounded-3xl p-8 shadow-sm border text-left">
+                    <h3 class="text-xl font-bold text-blue-900 mb-6 flex items-center">
+                        <i class="fas fa-clock mr-3"></i> Durasi Pelaksanaan Per Hari
+                    </h3>
+                    <div class="space-y-6">
+                        <div class="border-l-4 border-blue-500 pl-4">
+                            <h4 class="font-bold text-gray-800">Hari Pertama (Senin, 20 April 2026)</h4>
+                            <ul class="text-sm text-gray-600 mt-2 space-y-1">
+                                <li>• Latihan: <strong>10 Menit</strong></li>
+                                <li>• MTK & Numerasi (30 Soal): <strong>75 Menit</strong></li>
+                                <li>• Survei Karakter: <strong>20 Menit</strong></li>
+                            </ul>
+                        </div>
+                        <div class="border-l-4 border-indigo-500 pl-4">
+                            <h4 class="font-bold text-gray-800">Hari Kedua (Selasa, 21 April 2026)</h4>
+                            <ul class="text-sm text-gray-600 mt-2 space-y-1">
+                                <li>• Latihan: <strong>10 Menit</strong></li>
+                                <li>• B. Indo & Literasi (30 Soal): <strong>75 Menit</strong></li>
+                                <li>• Survei Sulingjar: <strong>20 Menit</strong></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pembagian Sesi -->
+                <div class="bg-blue-900 rounded-3xl p-8 shadow-lg text-white text-left overflow-hidden relative">
+                    <i class="fas fa-users-cog text-9xl absolute -bottom-10 -right-10 opacity-10"></i>
+                    <h3 class="text-xl font-bold mb-6 flex items-center">
+                        <i class="fas fa-door-open mr-3"></i> Jadwal Sesi Pelaksanaan
+                    </h3>
+                    <div class="space-y-4 relative z-10">
+                        <div class="bg-white/10 backdrop-blur p-4 rounded-xl border border-white/10 flex justify-between items-center">
+                            <div>
+                                <h4 class="font-bold">SESI I</h4>
+                                <p class="text-xs text-blue-200">Peserta No. Urut 1 - 17</p>
+                            </div>
+                            <div class="text-xl font-mono font-bold">07.00 – 08.45 WIB</div>
+                        </div>
+                        <div class="bg-white/10 backdrop-blur p-4 rounded-xl border border-white/10 flex justify-between items-center">
+                            <div>
+                                <h4 class="font-bold">SESI II</h4>
+                                <p class="text-xs text-blue-200">Peserta No. Urut 18 - 33</p>
+                            </div>
+                            <div class="text-xl font-mono font-bold">09.15 – 11.00 WIB</div>
+                        </div>
+                    </div>
+                    <p class="mt-6 text-xs text-blue-300 italic">*Harap hadir 15 menit sebelum sesi dimulai untuk persiapan login perangkat.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tata Tertib Peserta -->
+    <section id="tata-tertib" class="section-padding bg-white border-b">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="bg-slate-900 text-white rounded-[2rem] overflow-hidden shadow-2xl flex flex-col md:flex-row">
+                <div class="md:w-2/5 p-12 bg-blue-700 flex flex-col justify-center items-center text-center relative overflow-hidden">
+                    <i class="fas fa-user-shield text-9xl absolute -bottom-10 -right-10 opacity-10"></i>
+                    <h2 class="text-3xl font-extrabold relative z-10 text-white">Tata Tertib Peserta</h2>
+                    <p class="text-blue-100 mt-4 relative z-10 text-sm">Pedoman kedisiplinan selama TKA 2026.</p>
+                </div>
+                <div class="md:w-3/5 p-10 space-y-5">
+                    <div class="flex items-center gap-4 group text-white">
+                        <div class="w-10 h-10 border border-blue-500/30 rounded-lg flex items-center justify-center group-hover:bg-blue-600 transition-colors">1</div>
+                        <p class="text-sm">Datang tepat waktu (15 menit sebelum sesi dimulai).</p>
+                    </div>
+                    <div class="flex items-center gap-4 group border-t border-white/5 pt-4 text-white">
+                        <div class="w-10 h-10 border border-blue-500/30 rounded-lg flex items-center justify-center group-hover:bg-blue-600 transition-colors">2</div>
+                        <p class="text-sm">Mengenakan seragam sekolah yang rapi dan atribut lengkap.</p>
+                    </div>
+                    <div class="flex items-center gap-4 group border-t border-white/5 pt-4 text-white">
+                        <div class="w-10 h-10 border border-blue-500/30 rounded-lg flex items-center justify-center group-hover:bg-blue-600 transition-colors">3</div>
+                        <p class="text-sm">Membawa kartu peserta yang telah dibagikan Wali Kelas.</p>
+                    </div>
+                    <div class="flex items-center gap-4 group border-t border-white/5 pt-4 text-white">
+                        <div class="w-10 h-10 border border-blue-500/30 rounded-lg flex items-center justify-center group-hover:bg-blue-600 transition-colors">4</div>
+                        <p class="text-sm">Dilarang membawa alat komunikasi (HP) ke ruang tes.</p>
+                    </div>
+                    <div class="flex items-center gap-4 group border-t border-white/5 pt-4 text-white">
+                        <div class="w-10 h-10 border border-blue-500/30 rounded-lg flex items-center justify-center group-hover:bg-blue-600 transition-colors">5</div>
+                        <p class="text-sm">Menjaga ketenangan, kejujuran, dan kemandirian.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daftar Peserta Section -->
+    <section id="peserta" class="section-padding bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-blue-900 mb-4">Daftar Peserta TKA</h2>
+                <div class="inline-block px-4 py-1 bg-blue-100 text-blue-700 text-xs font-bold rounded-full uppercase tracking-widest">SD Negeri 1 Sukadanaham</div>
+            </div>
+            
+            <div class="max-w-4xl mx-auto overflow-hidden bg-white rounded-2xl shadow-xl border border-gray-100">
+                <div class="overflow-y-auto max-h-[500px]">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead class="bg-gray-50 sticky top-0">
+                            <tr>
+                                <th class="px-6 py-4 text-left text-xs font-bold text-gray-500 uppercase">No</th>
+                                <th class="px-6 py-4 text-left text-xs font-bold text-gray-500 uppercase">Nama Lengkap Murid</th>
+                                <th class="px-6 py-4 text-center text-xs font-bold text-gray-500 uppercase">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-100 bg-white text-gray-700">
+                            <script>
+                                const muridData = [
+                                    "ADHIBA AZAHRA", "AFIQAH LARASSATI", "AKBAR NURDAFFA PRATAMA", 
+                                    "ALFI RAYAN MARSWOLO RAMADANI", "ALIF ALGIFARI", "AMELIA TRI ANANDA", 
+                                    "ASCKA MALAICKA RAMADHAN", "BARA AZMI PURNAMA", "CHAILA SALSABILA PUTRI", 
+                                    "CLAUDIA DEMA CANTIKA", "FARIS ALFA DILLA", "HENDI ABIZAR ALFATAN", 
+                                    "KHALIZA KHUMAIRAH AZZAHRA", "LIDIA ANDINI SAPUTRI", "LISKHORI ANDIKA SAPUTRA", 
+                                    "M. FERO YANSYAH", "M. RAMADHAN PUTRA", "M. RIZKY PRATAMA", 
+                                    "M. TIYO ALVALIZI", "M. ZAKY ALLFARIZI", "MEILANI ASYIFAMUNGKAS", 
+                                    "MUHAMAD FATIH AL FATH", "MUHAMMAD AL HAFIZH", "MUHAMMAD ALFATTAHU SADEWA", 
+                                    "MUHAMMAD GIOVANO PRATAMA DEFIT", "MUHAMMAD PUTRA AZ KHADAFI", "NAOMI HASNAH KAMILA", 
+                                    "RAMADHAN DIGO SETIAWAN", "RIANA SAFITRI", "RIZKI SEPTIO", 
+                                    "SITI NUR AZIZAH", "TRISTAN RAKA ERLANSYAH", "WINDA ANANDA"
+                                ];
+                                
+                                document.write(muridData.map((nama, index) => `
+                                    <tr class="hover:bg-blue-50/50 transition">
+                                        <td class="px-6 py-4 text-sm font-bold text-blue-600">${index + 1}</td>
+                                        <td class="px-6 py-4 text-sm font-medium">${nama}</td>
+                                        <td class="px-6 py-4 text-center">
+                                            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800">
+                                                Terdaftar
+                                            </span>
+                                        </td>
+                                    </tr>
+                                `).join(''));
+                            </script>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <p class="mt-8 text-center text-sm text-gray-400 italic">Data diverifikasi oleh Administrasi Digital SDN 1 Sukadanaham.</p>
+        </div>
+    </section>
+
+    <!-- Bahan Belajar Section -->
+    <section id="bahan-belajar" class="section-padding bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-blue-900 mb-4">Bahan Belajar Peserta TKA</h2>
+                <p class="text-gray-500">Akses modul pembelajaran dan latihan simulasi resmi Pusmendik.</p>
+            </div>
+
+            <!-- Subject Selection Grid -->
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                
+                <!-- Math Card -->
+                <div class="relative bg-white border border-gray-100 rounded-3xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 group overflow-hidden">
+                    <div class="absolute top-0 right-0 p-4 opacity-5 group-hover:opacity-10 transition-opacity"><i class="fas fa-calculator text-7xl"></i></div>
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-blue-600 group-hover:text-white transition-all duration-300">
+                        <i class="fas fa-calculator text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-6 text-blue-900">Matematika & Numerasi</h3>
+                    <div class="space-y-4">
+                        <a href="https://pusmendik.kemendikdasmen.go.id/tka/tka/view/mata-pelajaran-wajib/sd" target="_blank" class="flex items-center justify-between p-4 rounded-xl bg-gray-50 hover:bg-blue-50 text-base font-semibold text-gray-700 hover:text-blue-700 transition border border-transparent hover:border-blue-200">
+                            <span>Materi & Contoh Soal</span> <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                        <a href="https://pusmendik.kemendikdasmen.go.id/tka/simulasi_tka" target="_blank" class="flex items-center justify-between p-4 rounded-xl bg-gray-50 hover:bg-indigo-50 text-base font-semibold text-gray-700 hover:text-indigo-700 transition border border-transparent hover:border-indigo-200">
+                            <span>Simulasi TKA</span> <i class="fas fa-laptop-code text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- B. Indo Card -->
+                <div class="relative bg-white border border-gray-100 rounded-3xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 group overflow-hidden">
+                    <div class="absolute top-0 right-0 p-4 opacity-5 group-hover:opacity-10 transition-opacity"><i class="fas fa-language text-7xl"></i></div>
+                    <div class="w-14 h-14 bg-red-100 text-red-600 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-red-600 group-hover:text-white transition-all duration-300">
+                        <i class="fas fa-language text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-6 text-red-900">B. Indonesia & Literasi</h3>
+                    <div class="space-y-4">
+                        <a href="https://pusmendik.kemendikdasmen.go.id/tka/tka/view/mata-pelajaran-wajib/sd/bahasa-indonesia" target="_blank" class="flex items-center justify-between p-4 rounded-xl bg-gray-50 hover:bg-red-50 text-base font-semibold text-gray-700 hover:text-red-700 transition border border-transparent hover:border-red-200">
+                            <span>Materi & Contoh Soal</span> <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                        <a href="https://pusmendik.kemendikdasmen.go.id/tka/simulasi_tka" target="_blank" class="flex items-center justify-between p-4 rounded-xl bg-gray-50 hover:bg-orange-50 text-base font-semibold text-gray-700 hover:text-orange-700 transition border border-transparent hover:border-orange-200">
+                            <span>Simulasi TKA</span> <i class="fas fa-laptop-code text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-1 md:col-span-2">
+                    <h3 class="text-2xl font-bold mb-6">SIAP-TKA</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed max-w-sm mb-4">
+                        Mendukung pemenuhan <strong>8 Dimensi Lulusan</strong> dan pembiasaan <strong>7 Kebiasaan Baik</strong> murid Kelas 6 SDN 1 Sukadanaham melalui penilaian yang objektif dan transparan.
+                    </p>
+                    <p class="text-blue-400 font-semibold text-sm">Platform ini dikembangkan oleh: Dedy W.K.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6 text-blue-400 uppercase tracking-widest text-xs">Alamat Sekolah</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        SD Negeri 1 Sukadanaham<br>
+                        Tanjung Karang Barat<br>
+                        Bandar Lampung, Lampung.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6 text-blue-400 uppercase tracking-widest text-xs">Ikuti Kami</h4>
+                    <div class="flex space-x-3">
+                        <a href="#" class="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center hover:bg-blue-600 transition-all shadow-lg"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center hover:bg-pink-600 transition-all shadow-lg"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center hover:bg-red-600 transition-all shadow-lg"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center hover:bg-green-600 transition-all shadow-lg"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-10 text-center text-slate-500 text-xs">
+                <p>&copy; 2026 Portal SIAP-TKA SDN 1 Sukadanaham. Seluruh hak cipta dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle Logic
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+</html>
